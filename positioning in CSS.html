@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>CSS positioning example   </title>
+
+<style>
+body{ margin:0;
+font-family: Arial, Helvetica, sans-serif;
+background:#f7f7f7;
+}
+
+header{
+background:#2b5797 ;
+color: aquamarine;
+text-align: center;
+padding: 15px;
+position: sticky;
+top: 0;
+z-index:100;
+}
+
+nav{ background: #4a6fa5;
+color: aliceblue;
+padding:10px;
+text-align: center;
+}
+
+nav a{     
+color: aliceblue;
+text-decoration:none;
+margin:0 15px;
+font-weight: bold;
+}
+
+nav a:hover{
+text-decoration: underline;
+background-color:lavender;
+color: black;
+}
+
+.content{ padding:10px;
+text-align: center;}
+
+main{
+background: #e8e8e8;
+display: inline-block;
+width: 68%;
+padding: 20px;
+vertical-align: top;
+box-shadow: 0 0 5 px rgb(rgb(5, 204, 171);
+}
+aside {
+background: #e8e8e8;
+display: inline-block;
+width: 25%;
+padding: 20px;
+margin-left: 10px;
+vertical-align: top;
+}
+
+
+footer {
+background: #333;
+color: white;
+text-align: center;
+padding: 10px;
+margin-top: 20px;
+}
+
+.position-examples{
+background: #b90ae572;
+margin-top: 20px;
+border: 2px dashed #aaa;
+padding: 20px;
+position: relative;
+}
+
+
+.static-box{
+background:#025da7;
+padding:10px;
+position: static;
+}
+
+.relative-box{
+background: #0759de;
+padding: 10px;
+position: relative;
+top: 15px;
+left: 20px;
+}
+
+.absolute-box{
+background: #dbb51e;
+padding:10px;
+position: absolute;
+top: 50px;
+right: 20px;
+width: 150px;
+border: 1px solid  #ccc;
+}
+
+.fixed-box{
+background: #02f3bf;
+padding:10px;
+position: fixed;
+top: 10px;
+right: 10px;
+box-shadow: 0 0 0 rgba(red, green, blue, alpha);
+border-radius: 8px ;
+}
+
+.sticky-note{
+background:#f9d7a0;
+padding:10px;
+position: sticky;
+top: 10px;
+margin:10px 0;
+box-shadow: 0 0 0 rgba(rgb(4, 179, 228);
+border-radius: 8px ;
+}
+
+}
+
+
+</style>
+
+
+
+</head>
+<body>
+<header>
+
+    <h1>CSS Positioning Examples</h1>
+
+</header>
+
+<nav>
+
+    <a href="#">Home</a>
+
+    <a href="#">Examples</a>
+
+    <a href="#">Contact</a>
+
+</nav>
+
+<div class="content">
+
+    <main>
+
+        <div class="position-examples">
+
+            <h3>Positioning Demonstration:</h3>
+
+            <div class="static-box">Static (default) — positioned normally in flow.</div>
+
+            <div class="relative-box">Relative — moved 15px down, 20px right from its original place.</div>
+
+            <div class="absolute-box">Absolute — positioned 50px from top and 20px from right of parent.</div>
+
+            <div class="sticky-note">Sticky — scroll to see me stick!</div>
+
+        </div>
+
+    </main>
+
+    <aside>
+
+        <h3>Sidebar</h3>
+
+        <p>This sidebar uses <strong>display: inline-block</strong>.</p>
+
+        <p>You can add widgets or links here.</p>
+
+    </aside>
+
+</div>
+
+<footer>
+
+    <p>&copy; 2025 My Website | All Rights Reserved</p>
+
+</footer>
+
+<!-- Fixed positioned element -->
+
+<div class="fixed-box">
+
+    Fixed Box — Always visible (bottom-right)
+
+</div>
+  
+</body>
+</html>
